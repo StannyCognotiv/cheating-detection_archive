@@ -1,0 +1,25 @@
+fastapi
+mangum
+uvicorn[standard]
+python-multipart
+
+numpy<2
+opencv-python-headless<4.12
+# mediapipe
+mediapipe==0.10.14
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+
+facenet-pytorch
+
+# ultralytics deps (but NOT opencv-python)
+pyyaml>=5.1
+requests>=2.0
+tqdm>=4.0
+psutil>=5.8
+matplotlib>=3.3
+scipy>=1.4
+pillow>=8.0
+ultralytics-thop>=2.0.18
